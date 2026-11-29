@@ -1,0 +1,45 @@
+= 30 November 2026
+
+== Meeting recording
+
+A link to the meeting recording will be provided after the meeting.
+
+== Attendees
+
+== Agenda
+
+=== Start meeting
+
+Welcome and W3C IPR reminder
+
+include::partial$upcoming-meeting-changes.adoc[]
+
+=== New members introduction
+
+=== Review previous action items
+
+* *ACTION:* Eric to merge PRs #288, #287, #14, and #11. -> NOT DONE (will need re-do of 1.4 draft submitted to SC)
+* *ACTION:* Matthew to propose a clarification for issue #290 on whether `cawg.identity.well-formed` can accompany an untrusted-credential failure. -> ???
+* *ACTION:* Matthew to draft a clarification for issue #289 on identity-assertion failure codes and C2PA manifest validity. -> ???
+
+=== Discuss proposed name
+
+Need to revise from C3A due to naming concerns. New proposal: *Creator Assertions Alliance.* We've obtained the domain creatorassertions.org. Objections? If not, we'll start the org formation process.
+
+=== Readout from trust task force: Scott
+
+=== Readout from UX task force: Matthew
+
+=== Readout from vLEI task force: Vasily
+
+=== Readout from definitions task force: Erik
+
+=== Matthew definition of consent prototype
+
+=== Other presentations?
+
+=== Review active PRs
+
+=== Review/triage new issues
+
+=== AOB
