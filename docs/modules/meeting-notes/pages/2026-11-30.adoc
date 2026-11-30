@@ -2,44 +2,114 @@
 
 == Meeting recording
 
-A link to the meeting recording will be provided after the meeting.
+https://us02web.zoom.us/rec/share/56Wnt5xgxFZFp1xIYpZkJqXDK0ZrGE6H6vADOzKrye5pfXpjvkBlrDvmKEdiYKFI.tvJYJXvQE7b_u4qJ[Meeting recording] (1h30m)
 
 == Attendees
 
-== Agenda
+// Compiled from Zoom participant screenshots.
+* Andy Rosen, SequenceKey
+* Badr Taddist, EBU
+* Bill Huang, Trufo
+* Brad Stewart, Verified Human
+* Charlie Halford, BBC
+* Dom Guinard, SSL.com
+* Eric Osterweil, Verisign
+* Eric Scouten, Adobe
+* Erik Passoja
+* Grace Rachmany, DIF
+* Jeremy Uzan, Universal Music Group
+* Matthew Rappard, Cognitive Proof
+* Nicholas Salvemini, Adobe
+* Peleus Uhley, Adobe
+* Philippe Mougin, AFP
+* Richard W. Kroon, EIDR
+* Scott Perry, Digital Governance Institute
+* Toby Weir-Jones, Verisign
+* Unidentified dial-in participant
+* Victor Grey, JLINC
+* Will Kreth, HAND (Human & Digital) Identity
+
+== Meeting notes
 
 === Start meeting
 
-Welcome and W3C IPR reminder
-
-include::partial$upcoming-meeting-changes.adoc[]
+🎥 _3'42":_ Eric welcomed the group and gave the standard reminder about the W3C IPR policy and DIF Code of Conduct.
 
 === New members introduction
 
+No introductions this week. A dial-in participant was not identified.
+
 === Review previous action items
 
-* *ACTION:* Eric to merge PRs #288, #287, #14, and #11. -> NOT DONE (will need re-do of 1.4 draft submitted to SC)
-* *ACTION:* Matthew to propose a clarification for issue #290 on whether `cawg.identity.well-formed` can accompany an untrusted-credential failure. -> ???
-* *ACTION:* Matthew to draft a clarification for issue #289 on identity-assertion failure codes and C2PA manifest validity. -> ???
+🎥 _4'24":_ Eric had not merged the four previously discussed PRs (#288, #287, #14, and #11). Because the identity assertion 1.4 draft submitted to the Steering Committee needs those corrections as well as the updated S/MIME interim trust-list sunset date, he will withdraw and resubmit a revised draft, aiming to do so within a day or two.
 
-=== Discuss proposed name
+Matthew reported that he had opened PRs for all his outstanding issues, including issues #290 and #289; the group reviewed the relevant changes later in the meeting.
 
-Need to revise from C3A due to naming concerns. New proposal: *Creator Assertions Alliance.* We've obtained the domain creatorassertions.org. Objections? If not, we'll start the org formation process.
+*ACTION:* Eric to prepare and resubmit the identity assertion 1.4 draft with the S/MIME sunset update and outstanding corrections.
+
+=== Proposed organization name
+
+🎥 _6'12":_ Eric proposed *Creator Assertions Alliance* and said the group had registered `creatorassertions.org`. The previous proposal, *Coalition for Creator Claims and Attribution* (C3A), had proved difficult to use because the desirable three-character domains were unavailable. Members discussed possible acronym conflicts, including CAA, and alternatives such as adding another “A.” Matthew found that `c3a.dev` was available, and Eric registered it during the meeting. The group supported proceeding with the previously-agreed name (C3A) rather than prolonging the naming process.
 
 === Readout from trust task force: Scott
 
+🎥 _16'51":_ Scott reported on three work streams. The task force is preparing a communication to Trust Over IP outlining requirements for further development of the Trust Registry Query Protocol (TRQP). Its main focus remains the CAWG certificate-policy draft, particularly defining levels of assurance and the identity checks needed for a commercial-grade certificate. The group is working through how to define those levels because they are not widely used outside the U.S. federal-government context.
+
+The third work stream is a governance-framework template for industry trust-registry communities. Trust Over IP is moving its governance metamodel from PDF into GitHub, which may provide a starting point once the certificate policy is further along. Scott also announced that Trust Task Force meetings will be extended to 90 minutes.
+
 === Readout from UX task force: Matthew
+
+🎥 _20'54":_ Matthew reported a walkthrough of the consent page, currently called Consentatron, and work reviewing the vLEI specification for gaps. He had added comments to a vLEI pull request.
 
 === Readout from vLEI task force: Vasily
 
-=== Readout from definitions task force: Erik
+Vasily was not present; there was no readout.
 
-=== Matthew definition of consent prototype
+=== Readout from definitions and consent task force: Erik
 
-=== Other presentations?
+🎥 _21'50":_ Erik said the definitions draft and a corresponding change request for the identity assertion were considered final. The group discussed how to define terms that are needed but not yet used in the specification, including defining an entity as a human or organization rather than a machine. Erik proposed bringing the definitions draft to a vote at the next meeting.
+
+Erik also said the consent specification was complete and had been awaiting changes proposed in a pull request. He proposed making those changes and bringing the specification to a vote at the next meeting. The discussion links were shared in chat: the https://docs.google.com/document/d/18OoJbW7MWeASApWIJZdNuFKPcnuqQgNMmD-CKzvQMgU/edit[definitions draft], https://github.com/decentralized-identity/cawg-identity-assertion/issues/295[identity assertion change request #295], https://cawg.io/consent/1.0-draft+initial-version/[CAWG Consent v1.0], and https://github.com/decentralized-identity/cawg-consent-assertion/pull/5[consent PR #5].
+
+=== Consent prototype
+
+🎥 _23'07":_ Matthew demonstrated a prototype covering identity enrollment, consent creation, signing, verification, and withdrawal. The enrollment flow illustrated a level-of-assurance-2 certificate process, including payment and identity checks, followed by key generation and certificate issuance.
+
+The consent flow distinguishes public terms that can travel with an asset from private contractual information held externally and referenced by a URI or hash. Matthew showed an individual and an organization signing a consent assertion, an organization controlling access through a trust registry, and consent verification. For consent that can be withdrawn, the prototype uses a status list; industry profiles can determine what information is public. The organization can also revoke a member's ability to issue new credentials and invalidate prior credentials.
+
+Peleus cautioned that putting personal email addresses in certificates distributed with media could expose people to harassment, stalking, and unwanted contact. Matthew agreed to update the example so a general-purpose certificate does not include an email address; Scott said email should remain an option for those who need it, not a universal requirement.
+
+The group discussed how to represent consent that changes over time. Matthew said a verifier can query whether consent was valid at a particular time, while a later change can affect future uses. Mutable consent can be managed externally; public, file-bound consent can use a status list. Scott emphasized the need for clear implementation guidance, and Matthew said the approach would rely on existing W3C status-list and TRQP specifications rather than inventing new controls.
+
+The discussion also surfaced the stalled work to integrate W3C Verifiable Credentials into the identity assertion. Matthew offered to submit a PR using the W3C standards with minimal CAWG-specific changes. Scott proposed restarting a task force on verifiable credentials, noting interest in using national digital-identity credentials. Drummond described Utah's State Endorsed Digital Identity (SEDI) work and its plans to support W3C credential formats. Grace identified relevant DIF contacts who could help connect participants.
+
+*ACTION:* Matthew to submit a PR for W3C Verifiable Credential support in the identity assertion and help restart the task force.
+
+*ACTION:* Scott to ask an interested contact about co-chairing the task force.
+
+=== Consent matrix presentation
+
+🎥 _55'29":_ Erik summarized a consent matrix developed by SAG-AFTRA's New Technology Committee and shared https://consentmatrix.app[Consent Matrix]. It covers six areas performers need to understand for informed consent: digital replicas and capture of likeness, voice, movement, or biometrics; characters and roles; derivative works; standalone digital assets and advertising; nudity; and usage terms and revocation. Erik described a pilot that records performer auditions and consent in a registry, including changes from audition-only use to a booking. The full demo was deferred.
 
 === Review active PRs
 
-=== Review/triage new issues
+🎥 _1h14'14":_ With the 1.4 S/MIME date change urgent, Eric said changes with unresolved questions could wait for a later version. The group reviewed Matthew's PRs:
+
+* A change to use C2PA's URL definition and link status codes to the specific assertion was considered straightforward; Eric agreed to merge it.
+* A clarification that an assertion can be well-formed even when its credential is not trusted matched the intended behavior; Eric agreed to merge it.
+* A clarification that CAWG failure codes are informational and do not, by themselves, invalidate the C2PA manifest was also accepted for merging.
+* A JSON-LD/schema reference change was held pending confirmation of the correct reference. Matthew will add the exact section for review.
+
+*ACTION:* Eric to merge the three PRs accepted during the meeting.
+
+*ACTION:* Matthew to provide the exact JSON-LD/schema reference for the deferred PR.
+
+=== Named actor claims and verifiable credentials
+
+🎥 _1h21'20":_ Charlie described a use case for adding verifiable credentials to identity assertions. The IPTC Verified News Publishers List currently includes X.509 certificates; a linked credential could separately state that an actor is a verified news publisher or holds another industry-specific status. Such credentials could vary by asset and jurisdiction.
+
+The group discussed a consistent way to express and resolve these credentials in an identity assertion, while allowing different credential systems and avoiding a requirement that every verifier support every system. Matthew described a “bridge” presentation that would bind external credentials to the CAWG signing certificate. The group agreed that use cases should be brought together in the revived task force. Scott will ask a potential co-chair about participating.
 
 === AOB
+
+🎥 _1h29'42":_ No additional business. The meeting closed at approximately 1h30m. The next meeting is in two weeks; the meeting after that (28 December) has been cancelled because it falls between Christmas and New Year's.
