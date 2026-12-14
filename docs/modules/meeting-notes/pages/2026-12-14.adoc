@@ -2,52 +2,173 @@
 
 == Meeting recording
 
-A link to the meeting recording will be provided after the meeting.
+https://us02web.zoom.us/rec/share/gIa0XPspRD_1qrVQ9Eo5VbjPE9ZLvsb11zPQh4pfNnj01PQQTtHgx4KPJjAbw0Uw.wdoykgcoLFA_3KbH[Meeting recording] (1h22m)
 
 == Attendees
 
-== Agenda
+// Compiled from Zoom participant screenshots.
+* Andrew Brown, Noosphere
+* Andy Rosen, SequenceKey
+* Bill Huang, Trufo
+* Brad Stewart, Verified Human
+* Eric Passoja, SAG/AFTRA
+* Eric Scouten, Adobe
+* Jenny Pretz, RIAA
+* Jeremy Uzan, Universal Music Group
+* Makki Elfatih, HKDolts
+* Matthew Quick, Verisign
+* Matthew Rappard, Cognitive Proof
+* Nicholas Salvemini, Adobe
+* Philippe Mougin, AFP
+* Scott Perry, Digital Governance Institute
+* Victor Grey, JLINC
+* Will Kreth, HAND (Human & Digital) Identity
+
+== Meeting notes
 
 === Start meeting
 
-Welcome and W3C IPR reminder
-
-include::partial$upcoming-meeting-changes.adoc[]
+🎥 _1'35":_ Eric welcomed the group and gave the standard reminder about the W3C IPR policy and DIF Code of Conduct.
 
 === New members introduction
 
+No formal introductions were made. One new participant appeared briefly but was not identified.
+
 === Review previous action items
 
-*ACTION:* Eric to prepare and resubmit the identity assertion 1.4 draft with the S/MIME sunset update and outstanding corrections. -> DONE and it's ratified!
+🎥 _4'43":_ Eric reported that the Steering Committee ratified the revised 1.4 identity-assertion specification. The primary change extends the interim S/MIME and IPTC trust-list sunset date to the end of 2027.
 
 === Reminder: Holiday break
 
-The next regularly-scheduled meeting (28 December) is cancelled. We'll resume on 11 January.
+🎥 _5'22":_ The 28 December meeting is cancelled. The group will resume on 11 January 2027.
 
 === Naming
 
-C3A did not pass naming muster (too easily conflated with a scam site). We're moving forward with a related name: *Creator Claims Alliance.* We have the domain creatorclaims.org.
+🎥 _5'29":_ Eric reported that C3A did not pass the naming review. In particular, `c3a.org` is redirected to a scamming site, creating an unacceptable association.
 
-*ACTION:* Eric to submit the JDF creation documents this week.
+After discussion with Scott and several other participants, the group agreed to move forward with *Creator Claims Alliance* and use https://creatorclaims.org[creatorclaims.org]. Eric said the name is intended to gate formation of the JDF; the organization name, technical specifications, and consumer-facing branding can be considered separately.
+
+Andy Rosen suggested that the group consider `Auctor Claims` or another Latin-derived name for later trademark or branding work. Eric noted that the organization name could remain distinct from the name of the technical assertion and consumer-facing products.
+
+The group accepted that an ideal acronym or domain will be difficult to find and that delaying formation to perfect it would be counterproductive.
+
+*ACTION:* Eric to initiate JDF formation using the name *Creator Claims Alliance*.
 
 === Readout from trust task force: Scott
 
+🎥 _11'08":_ Scott reported that the Trust Task Force is resolving levels of assurance for the assertions and X.509 credentials. The task force now has a GitHub-based certificate-policy draft with outstanding items identified as PR tasks.
+
+Scott said the task force will continue to meet through the holiday period and expects to meet again on 21 December and 4 January. He encouraged members to contribute while their regular workloads are lighter.
+
+The Trust Task Force is also introducing a core template for industry governance frameworks. Scott is moving the Trust over IP governance metamodel into GitHub so that the group can develop a CAWG template through PRs rather than continuing to work in PDF or other untracked formats.
+
+🎥 _14'22":_ Eric confirmed that the Trust Task Force meetings have been extended to 90 minutes.
+
 === Readout from UX task force: Matthew
+
+🎥 _15'24":_ Matthew reported that the UX Task Force is exploring wallet integration for signing CAWG assertions. The work includes a working example related to consent assertions.
+
+Matthew requested that regular UX task-force meetings be suspended until January. Work will continue, and he will send a notice to Grace-zel about the cancelled meetings.
+
+*ACTION:* Matthew to notify Grace-zel that UX Task Force meetings are cancelled until January.
 
 === Readout from vLEI task force: Vasily
 
-vLEI TF did not meet last week.
+🎥 _16'12":_ Vasily was not present, and the vLEI Task Force did not meet the previous week.
 
 === Readout from definitions and consent task forces: Erik
 
-(includes a demo!)
+🎥 _16'45":_ Erik reported on the combined definitions and consent meeting held on 10 December.
+
+The definitions task force agreed that a named actor must be a human or an organization composed of humans. AI systems, software, and hardware remain in C2PA's domain; CAWG records claims about human or organizational actors.
+
+The group also agreed that rights and contractual terms generally belong outside the CAWG assertion. They may be linked from the asset or held in an external registry. No decision was made about who should establish or operate rights standards.
+
+The consent assertion makes a human or organization assert a claim about consent. Erik said the vocabulary registry will be maintained separately by CCA and kept outside the specification. The names and definitions of consent terms may therefore evolve without changing the core assertion format.
+
+Erik announced that the definitions meeting is moving to 09:30 Pacific time. The meeting will continue to seek participation from the movie, advertising, recording, and other industries with relevant consent interests.
+
+=== Consent demonstration
+
+🎥 _31'55":_ Erik demonstrated a consent workflow involving an unnamed performer, an American Voice Actors Association-style organization, and a custodial consent registry.
+
+The demo distinguished three credentials:
+
+* identity credentials;
+* provenance credentials; and
+* consent credentials.
+
+An audio sample was recorded directly from the performer and bound to provenance, identity, and consent information. The demo used a C2PA capture attestation, C2PA content credentials, RSL terms, and an affidavit signed by the performer.
+
+The consent record was mutable and held in the registry rather than permanently rewriting the media. Erik demonstrated changing the terms for an audition to permit use in a booking. The media asset and the signed original did not need to be altered; the registry exposed the current and historical consent status.
+
+Scott emphasized that the professional organization operating the registry must have a governance framework describing how records are accepted or rejected. Matthew explained that an organization can require participants to agree to that governance, making the registry's transactions subject to the organization's rules.
+
+Jenny Pretz said the traditional recorded-music supply chain is not yet a natural consumer of the consent assertion. Erik and Matthew agreed that the recording industry can maintain autonomy over its registry and should participate in definitions discussions early enough to shape overlapping terms.
+
+Jeremy Uzan asked whether the overall structure could remain homogeneous and easy to understand across industries. Erik and Matthew said the external-registry concept is intended to support this: the core CAWG format can remain consistent while industry-specific registries govern their own terms and participants.
+
+=== Vocabulary registry discussion
+
+🎥 _30'57":_ Brad Stewart asked whether the vocabulary registry is maintained for CAWG in general or only for consent terms, and whether role values could live outside the specification.
+
+Erik provided the preliminary answer that governance of the registry is determined by the organization that operates it. Any material placed in the registry must be represented in standards that automated and legacy systems can read, rather than requiring human interpretation.
+
+Andy Rosen cautioned against duplicating existing rights or registry systems and mentioned AES, ISO SC29, SMPTE, and `symptom-ra.org` as established environments. Erik agreed to discuss this with Andy offline and to present the conclusions to the group.
+
+*ACTION:* Erik and Andy to discuss the relationship between the CAWG consent vocabulary, existing rights standards, and established registry systems.
 
 === Review active PRs
 
-See https://github.com/decentralized-identity/cawg-identity-assertion/pulls.
+🎥 _59'50":_ Eric moved to review active pull requests.
+
+Eric and Matthew noted that the identity-assertion failure-code changes appear to have been incorporated into the published 1.4 specification. Eric said it may be unnecessary to retain the old PR and will verify the published result before closing or updating it.
+
+Eric also noted that JSON-schema work has outstanding questions and that remaining PR details should be resolved in the normal review process.
+
+The chat listed https://github.com/decentralized-identity/cawg-identity-assertion/pull/303[identity assertion PR #303] as the verifiable-credentials draft.
 
 === Review/triage new issues
 
-See https://github.com/decentralized-identity/cawg-identity-assertion/issues.
+🎥 _1h02'06":_ Jeremy Uzan presented a diagram and explained his understanding of validation order:
+
+. A C2PA manifest is validated first.
+. The C2PA validator confirms the asset binding and manifest integrity.
+. If a C2PA manifest contains a CAWG identity assertion, the validator evaluates the CAWG assertion independently, including the assertion's credential type and CAWG trust rules.
+. The CAWG assertion must be demonstrably bound to the same asset as the C2PA claim.
+
+Eric explained that CAWG and C2PA trust lists are independent. C2PA comes first, then CAWG credentials are evaluated according to their own rules.
+
+Eric described the signing process: the system reserves enough space for the CAWG identity assertion, calculates the hard-binding assertion for the asset, references that assertion from both C2PA and CAWG signatures, and only then incorporates the CAWG signature into the C2PA claim. This prevents the C2PA or CAWG assertion from changing after signing.
+
+Jeremy said he would like a live SDK demonstration to show manifest writing and validation. Eric offered to arrange a demonstration.
+
+*ACTION:* Eric to arrange a live CAWG/C2PA manifest-writing and validation demonstration for Jeremy and the group.
+
+=== Verifiable credentials and task forces
+
+🎥 _1h10'19":_ Matthew proposed that normative communication requirements be defined for transferring a person's verifiable credentials from a wallet or other credential holder to the software that signs the C2PA/CAWG manifest.
+
+Matthew asked whether DIDComm could serve as the communication mechanism. Eric said he views the transport as an implementation detail for signing software, but Matthew raised the risk of a fragmented ecosystem if each implementation chooses a different method.
+
+The group agreed that the operational details should be handled by a task force rather than by making a premature normative decision in the full working group.
+
+🎥 _1h15'44":_ Scott moved to reinstate the Verifiable Credentials Task Force next year and create an industry-governance task force to work in parallel with the Trust Task Force. Scott offered to co-chair the governance task force. Matthew agreed to convene the first meetings of the Verifiable Credentials Task Force.
+
+The motions received support from the participants.
+
+*ACTION:* Matthew to convene the first Verifiable Credentials Task Force meetings in 2027.
+
+*ACTION:* Scott to co-chair the industry-governance task force in parallel with the Trust Task Force.
+
+Matthew proposed creating a developer-only trust list for testing interoperability, with no trust value outside CAWG development. Erik supported the concept only if it was clearly labeled as an internal developer resource. The group agreed to address the developer trust list and registry governance in the reopened Verifiable Credentials Task Force.
+
+Erik raised the need to define the governance of registries and trust lists, including transparent constitution, membership, referral, removal, and appeal rules, before publishing public trust infrastructure. Andy cautioned against duplicating the registries and standards already maintained by SMPTE, ANSI, and other established organizations.
+
+*ACTION:* Matthew to raise the developer trust-list proposal in the Verifiable Credentials Task Force.
 
 === AOB
+
+🎥 _1h21'41":_ The meeting closed after a brief exchange about vocabulary registries and compatibility with existing industry standards.
+
+Eric thanked participants for their time and wished everyone a good holiday break. The next meeting is 11 January 2027.
