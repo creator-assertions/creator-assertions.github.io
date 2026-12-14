@@ -1,0 +1,53 @@
+= 14 December 2026
+
+== Meeting recording
+
+A link to the meeting recording will be provided after the meeting.
+
+== Attendees
+
+== Agenda
+
+=== Start meeting
+
+Welcome and W3C IPR reminder
+
+include::partial$upcoming-meeting-changes.adoc[]
+
+=== New members introduction
+
+=== Review previous action items
+
+*ACTION:* Eric to prepare and resubmit the identity assertion 1.4 draft with the S/MIME sunset update and outstanding corrections. -> DONE and it's ratified!
+
+=== Reminder: Holiday break
+
+The next regularly-scheduled meeting (28 December) is cancelled. We'll resume on 11 January.
+
+=== Naming
+
+C3A did not pass naming muster (too easily conflated with a scam site). We're moving forward with a related name: *Creator Claims Alliance.* We have the domain creatorclaims.org.
+
+*ACTION:* Eric to submit the JDF creation documents this week.
+
+=== Readout from trust task force: Scott
+
+=== Readout from UX task force: Matthew
+
+=== Readout from vLEI task force: Vasily
+
+vLEI TF did not meet last week.
+
+=== Readout from definitions and consent task forces: Erik
+
+(includes a demo!)
+
+=== Review active PRs
+
+See https://github.com/decentralized-identity/cawg-identity-assertion/pulls.
+
+=== Review/triage new issues
+
+See https://github.com/decentralized-identity/cawg-identity-assertion/issues.
+
+=== AOB
